@@ -1,36 +1,141 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Abdulwasiu Mufutau — Developer Portfolio
+
+A personal portfolio website showcasing my projects, development experience, technical skills, and thoughts on web development.
+
+Built with **Next.js, TypeScript, Tailwind CSS, and Motion**, with a focus on responsive design, accessibility, and a clean editorial aesthetic.
+
+## Overview
+
+This portfolio serves as my personal space on the web to introduce myself, showcase selected projects, share my development journey, and provide a way for visitors to get in touch.
+
+## Features
+
+- **Responsive Design:** Optimised layouts for mobile, tablet, and desktop screens.
+- **About Section:** An introduction to my background and approach to development.
+- **Selected Projects:** A showcase of personal and collaborative software projects, with links to live applications and source code.
+- **Experience Timeline:** Highlights my software development experience and ongoing work.
+- **Developer Blog:** A dedicated blog with individual article pages and support for formatted text, lists, and syntax-highlighted code snippets.
+- **Contact Form:** Functional contact form integrated with Resend for email delivery.
+- **SEO:** Page-specific metadata, Open Graph and Twitter metadata, robots.txt, and XML sitemap.
+- **Animations:** Interactive transitions and visual effects powered by Motion.
+
+## Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| Next.js | React framework and application routing |
+| React | User interface development |
+| TypeScript | Static typing |
+| Tailwind CSS | Styling and responsive layouts |
+| Motion | Animations and transitions |
+| Lucide React | Icons |
+| React Syntax Highlighter | Code syntax highlighting |
+| Resend | Contact form email delivery |
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+- Node.js
+- pnpm
+- Git
+
+### Installation
+
+Clone the repository:
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/abdulwasiu2005/portfolio-1.git
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Navigate into the project:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+cd abdulwasiu-portfolio
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Install dependencies:
 
-## Learn More
+```bash
+pnpm install
+```
 
-To learn more about Next.js, take a look at the following resources:
+### Environment Variables
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Create a `.env.local` file in the project root and configure the Resend API key:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```env
+RESEND_API_KEY=your_resend_api_key
+```
 
-## Deploy on Vercel
+Add any other environment variables required by your contact API implementation.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+**Important:** Never commit `.env.local` or expose private API keys in your source code.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Run the Development Server
+
+```bash
+pnpm dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+### Production Build
+
+To create a production build:
+
+```bash
+pnpm build
+```
+
+To run the production build locally:
+
+```bash
+pnpm start
+```
+
+## Project Structure
+
+```text
+abdulwasiu-portfolio/
+├── app/
+│   ├── api/
+│   │   └── contact/
+│   ├── blog/
+│   │   └── [slug]/
+│   ├── globals.css
+│   ├── layout.tsx
+│   ├── page.tsx
+│   ├── robots.ts
+│   └── sitemap.ts
+├── components/
+├── data/
+│   └── blogData.ts
+├── public/
+│   └── images/
+├── package.json
+└── README.md
+```
+
+*The structure above highlights the main application directories; additional files and components may exist.*
+
+## Featured Projects
+
+Some projects showcased in this portfolio include:
+
+- **Mchopify:** A food menu application built with Next.js, React, TypeScript, and Tailwind CSS.
+- **Book Notes:** A book review and rating application built with Node.js, Express, and PostgreSQL.
+- **Blog Hub:** A blogging application built with Express, EJS, and Bootstrap.
+- **Onijekuje Chopify:** Collaborative development work involving a Next.js website, administration dashboard, and POS system.
+
+## Contact
+
+If you'd like to discuss a project, collaboration, or development opportunity, feel free to reach out through the contact form on my portfolio.
+
+- **GitHub:** [abdulwasiu2005](https://github.com/abdulwasiu2005)
+
+---
+
+Built with curiosity, consistency, and a passion for creating thoughtful web experiences.
+
+**Abdulwasiu Mufutau**
