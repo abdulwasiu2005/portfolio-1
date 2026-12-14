@@ -13,6 +13,7 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://portfolio-1-gray-three.vercel.app"),
   title: {
     default: "Abdulwasiu Mufutau | Full-Stack Developer",
     template: "%s | Abdulwasiu Mufutau",
