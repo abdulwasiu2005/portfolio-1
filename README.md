@@ -51,7 +51,7 @@ git clone https://github.com/abdulwasiu2005/portfolio-1.git
 Navigate into the project:
 
 ```bash
-cd abdulwasiu-portfolio
+cd portfolio-1
 ```
 
 Install dependencies:
