@@ -29,6 +29,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
             type: "article",
             images: article.image ? [article.image] : [],
         },
+        alternates: {
+            canonical: `/blog/${article.slug}`,
+        }
     }
 };
 

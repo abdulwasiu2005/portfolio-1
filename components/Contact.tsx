@@ -4,6 +4,7 @@ import { ArrowUpRight, LoaderCircle, X } from "lucide-react";
 import Link from "next/link";
 import React, { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
+import { FaGithub, FaLinkedin, FaXTwitter, FaPhone, FaEnvelope, FaCode } from "react-icons/fa6";
 
 export default function Contact() {
     const [year, setYear] = useState(2026);
@@ -101,10 +102,14 @@ export default function Contact() {
                                 href="https://github.com/abdulwasiu2005"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="flex items-center gap-1 text-xs font-medium tracking-widest hover:text-accent transition-colors"
+                                aria-label="Visit my Github profile"
+                                className="text-secondary hover:text-accent transition-colors"
                                 >
-                                    GitHub 
-                                    <ArrowUpRight size={16} strokeWidth={1.5} aria-hidden="true" />
+                                    <div className="hidden lg:flex lg:items-center lg:gap-1 lg:text-xs lg:font-medium lg:tracking-widest">
+                                        <span>Github</span> 
+                                        <ArrowUpRight size={16} strokeWidth={1.5} aria-hidden="true" />
+                                    </div>
+                                    <FaGithub className="h-5 w-5 lg:hidden" aria-hidden="true" />
                                 </Link>
                             </li>
                             <li>
@@ -112,10 +117,14 @@ export default function Contact() {
                                 href="https://www.linkedin.com/in/abdulwasiu-mufutau-717372426/"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="flex items-center gap-1 text-xs font-medium tracking-widest hover:text-accent transition-colors"
+                                aria-label="Visit my Linkedin profile"
+                                className="text-secondary hover:text-accent transition-colors"
                                 >
-                                    LinkedIn 
-                                    <ArrowUpRight size={16} strokeWidth={1.5} aria-hidden="true" />
+                                    <div className="hidden lg:flex lg:items-center lg:gap-1 lg:text-xs lg:font-medium lg:tracking-widest">
+                                        <span>LinkedIn</span> 
+                                        <ArrowUpRight size={16} strokeWidth={1.5} aria-hidden="true" />
+                                    </div>
+                                    <FaLinkedin className="h-5 w-5 lg:hidden" aria-hidden="true" />
                                 </Link>
                             </li>
                             <li>
@@ -123,10 +132,14 @@ export default function Contact() {
                                 href="https://x.com/noob_dev01"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="flex items-center gap-1 text-xs font-medium tracking-widest hover:text-accent transition-colors"
+                                aria-label="Visit my X (formerly Twitter) profile"
+                                className="text-secondary hover:text-accent transition-colors"
                                 >
-                                    X(Twitter) 
-                                    <ArrowUpRight size={16} strokeWidth={1.5} aria-hidden="true" />
+                                    <div className="hidden lg:flex lg:items-center lg:gap-1 lg:text-xs lg:font-medium lg:tracking-widest">
+                                        <span>X(Twitter)</span> 
+                                        <ArrowUpRight size={16} strokeWidth={1.5} aria-hidden="true" />
+                                    </div>
+                                    <FaXTwitter className="h-5 w-5 lg:hidden" aria-hidden="true" />
                                 </Link>
                             </li>
                         </ul>
@@ -146,7 +159,7 @@ export default function Contact() {
                             setIsSuccess(false);
                             setIsModalOpen(true)
                         }}
-                        className="bg-secondary text-primary border border-secondary rounded-full px-6 py-3 mr-4 hover:bg-accent transition-all duration-300">Get in touch</button>
+                        className="bg-secondary text-primary border border-secondary rounded-full px-6 py-3 mr-4 mb-4 hover:bg-accent transition-all duration-300">Get in touch</button>
                         <span className="inline-flex items-center gap-2 leading-none">
                             <span className="size-2 shrink-0 rounded-full bg-accent"></span>
                             Open to opportunities
@@ -159,22 +172,25 @@ export default function Contact() {
                 <div className="mt-16 lg:mt-40 border-t border-secondary/30 pt-6 grid grid-cols-1 sm:grid-cols-3 gap-6">
 
                     <div>
-                        <p className="text-xs tracking-widest text-secondary/60 mb-2">PHONE</p>
-                        <a href="tel:+2349014069639" className="hover:text-accent transition-colors">
+                        <p className="hidden lg:text-xs lg:tracking-widest lg:text-secondary/60 lg:mb-2">PHONE</p>
+                        <FaPhone aria-hidden="true" />
+                        <a href="tel:+2349014069639" className="text-xs hover:text-accent transition-colors">
                             +234 901 406 9639
                         </a>
                     </div>
 
                     <div className="justify-self-center">
-                        <p className="text-xs tracking-widest text-secondary/60 mb-2">EMAIL</p>
-                        <a href="mailto:abdulwasiumufutau69639@gmail.com" className="break-all hover:text-accent transition-colors">
+                        <p className="hidden lg:text-xs lg:tracking-widest lg:text-secondary/60 lg:mb-2">EMAIL</p>
+                        <FaEnvelope aria-hidden="true" />
+                        <a href="mailto:abdulwasiumufutau69639@gmail.com" className="break-all text-xs hover:text-accent transition-colors">
                             abdulwasiumufutau69639@gmail.com
                         </a>
                     </div>
 
                     <div className="justify-self-end">
-                        <p className="text-xs tracking-widest text-secondary/60 mb-2">CREDIT</p>
-                        <p>Designed and developed by <Link href="/#about" className="underline hover:text-accent transition-colors">me</Link>.</p>
+                        <p className="hidden lg:text-xs lg:tracking-widest lg:text-secondary/60 lg:mb-2">CREDIT</p>
+                        <FaCode aria-hidden="true" />
+                        <p className="text-xs">Designed and developed by <Link href="/#about" className="underline hover:text-accent transition-colors">me</Link>.</p>
                     </div>
 
                 </div>
@@ -194,7 +210,7 @@ export default function Contact() {
                         role="dialog"
                         aria-modal="true"
                         onClick={closeModal}
-                        className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm"
+                        className="fixed inset-0 z-500 flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm"
                     >
                         <motion.div
                             initial={{ opacity: 0, scale: 0.95, y: 20 }}

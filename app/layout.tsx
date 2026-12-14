@@ -40,6 +40,9 @@ export const metadata: Metadata = {
       description: "Portfolio of Abdulwasiu Mufutau, a developer building responsive and user-friendly web applications with modern technologies.",
       images: ["/images/og-image.png"],
   },
+  verification: {
+    google: "AoVF3IdxoH4xpKxB6ariNiMq13zS0z25xmbMn7sk5I8",
+  },
 }
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

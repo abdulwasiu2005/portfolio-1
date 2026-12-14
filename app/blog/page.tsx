@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   title: "Blog",
   description:
     "Thoughts and articles of Abdulwasiu Mufutau as a developer.",
+  alternates: {
+    canonical: "/blog",
+  }
 };
 
 export default function BlogPage() {
